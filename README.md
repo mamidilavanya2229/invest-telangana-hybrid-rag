@@ -125,6 +125,13 @@ python -m streamlit run app.py
 - Source document display
 - Handling of questions with unavailable information
 
+
+-## Application Screenshot
+
+Here is a screenshot of the Hybrid RAG Assistant running in Streamlit:
+
+![RAG Chatbot Screenshot](screenshots/rag-chatbot.png)
+
 ## GitHub Repository
 
 https://github.com/mamidilavanya2229/invest-telangana-hybrid-rag

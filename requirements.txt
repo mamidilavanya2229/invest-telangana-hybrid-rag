@@ -1,0 +1,12 @@
+
+langchain
+langchain-core
+langchain-community
+langchain-classic
+langchain-text-splitters
+langchain-google-genai
+faiss-cpu
+rank-bm25
+pypdf
+streamlit
+python-dotenv
